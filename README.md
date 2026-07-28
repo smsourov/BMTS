@@ -1,6 +1,6 @@
 # Bus Ticket Manage System
 
-This was CSE215 project in 2021.
+This was our CSE215 project in 2021.
 
 ## Project Members
 
